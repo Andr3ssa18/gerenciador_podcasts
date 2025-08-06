@@ -1,0 +1,32 @@
+[
+  {
+    "podcastName": "flow",
+    "episode": "CBUM - Flow #319",
+    "videoId": "pQSuQmUfS30",
+    "categories": ["saúde", "esporte", "bodybuilder"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "RUBENS BARRICHELLO - Flow #339",
+    "videoId": "4KDGTdiOV4I",
+    "categories": ["esporte", "corrida"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "MARIO SERGIO CORTELLA - Flow #474",
+    "videoId": "Gd6aSyT2NqE",
+    "categories": ["mentalidade, filosofia"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "TIAGO TCAR + RICARDINHO ACF - Flow #476",
+    "videoId": "grVc1z6lwVk",
+    "categories": ["esporte, carro"]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "VENUS DAY TALKS PODCAST - Ep. 94 - Papo com Camila Fremder",
+    "videoId": "g8zZ1Dp-fn4",
+    "categories": ["humor"]
+  }
+]
